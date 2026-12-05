@@ -1,6 +1,6 @@
 # Battleship-Game (Zybo Z7-10)
 
-Final Project Perancangan Sistem Digital (PSD) — Game Battleship berbasis FPGA Digilent Zybo Z7-10.
+Final Project Perancangan Sistem Digital (PSD) - Game Battleship berbasis FPGA Digilent Zybo Z7-10.
 
 ## Struktur Folder
 - `constraints/` : Konfigurasi pin fisik papan Zybo Z7-10 (`battleship.xdc`)
