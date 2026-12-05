@@ -1,0 +1,16 @@
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+Debug/
+Release/
+_ide/
+*.elf
+*.bit
+*.xsa
